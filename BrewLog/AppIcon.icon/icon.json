@@ -1,0 +1,52 @@
+{
+  "fill" : {
+    "automatic-gradient" : "srgb:0.00000,0.54108,0.12540,1.00000"
+  },
+  "groups" : [
+    {
+      "layers" : [
+        {
+          "fill" : {
+            "solid" : "srgb:0.93036,0.95248,1.00000,1.00000"
+          },
+          "image-name" : "translate.png",
+          "name" : "translate",
+          "position" : {
+            "scale" : 3.89,
+            "translation-in-points" : [
+              137,
+              146
+            ]
+          }
+        },
+        {
+          "fill" : {
+            "solid" : "srgb:0.93036,0.95248,1.00000,1.00000"
+          },
+          "image-name" : "cup.and.heat.waves.png",
+          "name" : "cup.and.heat.waves",
+          "position" : {
+            "scale" : 5.81,
+            "translation-in-points" : [
+              -49,
+              -123
+            ]
+          }
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.3
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "squares" : [
+      "iOS"
+    ]
+  }
+}
