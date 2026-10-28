@@ -22,7 +22,13 @@ struct ContentView: View {
     @State private var showingTip = false
     @State private var selectedID: Brew.ID?
 
-    private let screenTitle = "Brews"
+    private let screenTitle = LocalizedStringResource("Brews", comment: "Navigation title of the main list of brews")
+    private let removeString = LocalizedStringResource("Remove Favorite", comment: "Swipe action that removes a brew from favorites")
+    private let addString = LocalizedStringResource("Add Favorite", comment: "Swipe action that adds a brew to favorites")
+    private let tipString = LocalizedStringResource("Tips", comment: "Toolbar button that shows a usage tip")
+    private let tipTitleString = LocalizedStringResource("Tip", comment: "Title of the alert that shows a usage tip")
+    private let okString = LocalizedStringResource("OK", comment: "Button that dismisses the tip alert")
+    private let cuTitleString = LocalizedStringResource("Select a brew", comment: "Title of the ContentUnavailable View if no brew is selected")
 
     var body: some View {
         NavigationSplitView {
@@ -32,33 +38,33 @@ struct ContentView: View {
                         BrewRow(brew: brew, isFavorite: favorites.contains(brew.id))
                             .tag(brew.id)
                         .swipeActions {
-                            Button(favorites.contains(brew.id) ? "Remove Favorite" : "Add Favourite") {
+                            Button(favorites.contains(brew.id) ? removeString : addString) {
                                 toggle(brew)
                             }
                             .tint(.yellow)
                         }
                     }
                 } header: {
-                    Text("Good morning, coffee lover!")
+                    Text(LocalizedStringResource("Good morning, coffee lover!", comment: "Greeting shown above the list of views"))
                 }
             }
             .navigationTitle(screenTitle)
             .toolbar {
-                Button("Tips", systemImage: "lightbulb") { showingTip = true }
+                Button(tipString, systemImage: "lightbulb") { showingTip = true }
             }
-            .alert("Tip", isPresented: $showingTip) {
-                Button("OK", role: .cancel) { }
+            .alert(tipTitleString, isPresented: $showingTip) {
+                Button(okString, role: .cancel) { }
             } message: {
-                Text("Swipe a brew to mark it as a favorite.")
+                Text(LocalizedStringResource("Swipe a brew to mark it as a favorite.", comment:"Body of the usage tip alert"))
             }
         } detail:  {
             if let brew = Brew.samples.first(where: {$0.id == selectedID}) {
                 BrewDetailView(brew: brew, isFavorite: favorites.contains(brew.id))
             } else {
                 ContentUnavailableView(
-                    "Select a Brew",
+                    cuTitleString,
                     systemImage: "cup.and.heat.waves",
-                    description: Text("Choose a brew from the list to see its details.")
+                    description: Text(LocalizedStringResource("Choose a brew from the list to see its details.", comment:"Instructions to tap on a brew from the list"))
                 )
             }
         }
@@ -88,17 +94,16 @@ struct BrewRow: View {
                 Text(brew.roaster)
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
-                    .lineLimit(1)
             }
             Spacer()
-            Text(brew.method.rawValue)
+            Text(brew.method.displayName)
                 .font(.caption)
                 .lineLimit(1)
-                .frame(width: 70)
+                .minimumScaleFactor(0.75)
             if isFavorite {
                 Image(systemName: "star.fill")
                     .foregroundStyle(.yellow)
-                    .accessibilityLabel("Favorite")
+                    .accessibilityLabel(Text(LocalizedStringResource("Favorite", comment: "VoiceOver label for the star shown next to a favorite brew")))
             }
         }
     }

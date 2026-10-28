@@ -1,0 +1,114 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "^[%lld cup](inflect: true)" : {
+      "comment" : "How many cups of coffee the brew makes. The number is the count of cups"
+    },
+    "^[%lld star](inflect: true)" : {
+      "comment" : "Star rating of a brew. The number is how many stars out of 5"
+    },
+    "Add Favorite" : {
+      "comment" : "Swipe action that adds a brew to favorites"
+    },
+    "AeroPress" : {
+      "comment" : "Brew method: brewed in an AeroPress. AeroPress is a brand name and may stay untranslated"
+    },
+    "Bag price: %@" : {
+      "comment" : "Price paid for the bag of beans.  The placeholder is a formatted price"
+    },
+    "Bloom" : {
+      "comment" : "Brewing step 2: wet the grounds with a little hot wter so they release gas. A coffee term not a flower"
+    },
+    "Brewed %@" : {
+      "comment" : "When the brew was made.  The placeholder is a formatted date and time"
+    },
+    "Brews" : {
+      "comment" : "Navigation title of the main list of brews"
+    },
+    "Choose a brew from the list to see its details." : {
+      "comment" : "Instructions to tap on a brew from the list"
+    },
+    "Clean and bright. Pour slowly in small circles." : {
+      "comment" : "Short description of the pour over method"
+    },
+    "Cold Brew" : {
+      "comment" : "Brew method: coffee steeped in cold water for many hours"
+    },
+    "Dose: %@" : {
+      "comment" : "Weight of coffee used. The placeholder is a formatted weight such a 18 g"
+    },
+    "Espresso" : {
+      "comment" : "Brew method: a short, intense shot of coffee made under pressure"
+    },
+    "Favorite" : {
+      "comment" : "VoiceOver label for the star shown next to a favorite brew"
+    },
+    "French Press" : {
+      "comment" : "Brew method: coffee steeped in a plunger pot, then pressed"
+    },
+    "Full-bodied and rich. Steep, then press gently." : {
+      "comment" : "Short description of the French press method"
+    },
+    "Good morning, coffee lover!" : {
+      "comment" : "Greeting shown above the list of views"
+    },
+    "Grind" : {
+      "comment" : "Brewing step 1: grind the coffee beans. A verb"
+    },
+    "Just brewed %@!" : {
+      "comment" : "Text shared with friends. The placeholder is the name of a coffee bean."
+    },
+    "Mellow and sweet. Steep slowly in cold water." : {
+      "comment" : "Short description of the cold brew method"
+    },
+    "OK" : {
+      "comment" : "Button that dismisses the tip alert"
+    },
+    "One of your favorites" : {
+      "comment" : "Shown on a brew that the use has marked as a favorite"
+    },
+    "Pour" : {
+      "comment" : "Brewing step 3. pour the rest of the hot water over the grounds: A verb."
+    },
+    "Pour Over" : {
+      "comment" : "Brew method: hot water poured slowly over coffee grounds in a filter"
+    },
+    "Remove Favorite" : {
+      "comment" : "Swipe action that removes a brew from favorites"
+    },
+    "Select a brew" : {
+      "comment" : "Title of the ContentUnavailable View if no brew is selected"
+    },
+    "Share" : {
+      "comment" : "Button that shares this view with other people. A verb"
+    },
+    "Short and intense. Pull a shot under pressure." : {
+      "comment" : "Short description of the espresso method. Pull a shot is barista slang for making espresso"
+    },
+    "Smooth and fast. Stir, then press steadily." : {
+      "comment" : "Short description of the AeroPress method"
+    },
+    "Swipe a brew to mark it as a favorite." : {
+      "comment" : "Body of the usage tip alert"
+    },
+    "Temperature: %@" : {
+      "comment" : "Water temperature, The placeholder is a formatted temperature such as 96 °C"
+    },
+    "Time: %@" : {
+      "comment" : "How long the brew took. The placeholder is a formatted duration such as 3 min, 30 seconds"
+    },
+    "Tip" : {
+      "comment" : "Title of the alert that shows a usage tip"
+    },
+    "Tips" : {
+      "comment" : "Toolbar button that shows a usage tip"
+    },
+    "Visit Roaster" : {
+      "comment" : "Button that opens the roaster's website"
+    },
+    "Water: %@" : {
+      "comment" : "Amount of water used. The placeholder is a formated volume such as 300ml"
+    }
+  },
+  "version" : "1.3"
+}

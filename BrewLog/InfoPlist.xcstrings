@@ -1,0 +1,42 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "comment" : "Name of the app shown under its icon",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Brew Log"
+          }
+        }
+      }
+    },
+    "CFBundleName" : {
+      "comment" : "Short name for the app.  Do not translate.  It is the product name",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "BrewLog"
+          }
+        }
+      }
+    },
+    "NSCameraUsageDescription" : {
+      "comment" : "Explain why the app asks for camera access. It is used to scan a barcode on a bag of beans.",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Scan the barcode on a bag of beans to add it to your log."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.3"
+}

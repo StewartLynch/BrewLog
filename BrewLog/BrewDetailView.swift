@@ -20,29 +20,26 @@ import SwiftUI
 struct BrewDetailView: View {
     let brew: Brew
     let isFavorite: Bool
-
-    private var brewedText: String {
-        let formatter = DateFormatter()
-        formatter.dateFormat = "MM/dd/yyyy"
-        return "Brewed " + formatter.string(from: brew.brewedAt)
+    private var doseText: String {
+        Measurement(value: brew.doseGrams, unit: UnitMass.grams)
+            .formatted(.measurement(width: .abbreviated, usage: .asProvided))
     }
 
-    private var ratingText: String {
-        let word = brew.rating == 1 ? "star" : "stars"
-        return "\(brew.rating) \(word)"
+    private var waterText: String {
+        Measurement(value: brew.waterMl, unit: UnitVolume.milliliters)
+            .formatted(.measurement(width: .abbreviated, usage: .asProvided))
     }
 
-    private var cupsText: String {
-        let word = brew.cups == 1 ? "cup" : "cups"
-        return "Makes \(brew.cups) \(word)"
+    private var temperatureText: String {
+        Measurement(value: brew.temperatureC, unit: UnitTemperature.celsius)
+            .formatted(.measurement(width: .abbreviated, usage: .weather))
     }
-
     private var timeText: String {
-        "\(brew.brewSeconds / 60):" + String(format: "%02d", brew.brewSeconds % 60)
+        Duration.seconds(brew.brewSeconds).formatted(.units(allowed: [.hours, .minutes,.seconds], width: .abbreviated))
     }
 
     private var shareMessage: String {
-        "Just brewed " + brew.beanName + "!"
+        String(localized:"Just brewed \(brew.beanName)!", comment: "Text shared with friends. The placeholder is the name of a coffee bean.")
     }
 
     var body: some View {
@@ -56,19 +53,19 @@ struct BrewDetailView: View {
 
                 Text(brew.method.blurb)
 
-                Text(ratingText)
-                Text(cupsText)
-                Text("Dose: \(String(format: "%.0f", brew.doseGrams)) g")
-                Text("Water: \(String(format: "%.0f", brew.waterMl)) ml")
-                Text("Temperature: \(String(format: "%.0f", brew.temperatureC))°C")
-                Text("Time: " + timeText)
-                Text("Bag price: $\(String(format: "%.2f", brew.bagPrice))")
-                Text(brewedText)
+                Text("^[\(brew.rating) star](inflect: true)", comment: "Star rating of a brew. The number is how many stars out of 5")
+                Text("^[\(brew.cups) cup](inflect: true)", comment: "How many cups of coffee the brew makes. The number is the count of cups")
+                Text("Dose: \(doseText)", comment: "Weight of coffee used. The placeholder is a formatted weight such a 18 g")
+                Text("Water: \(waterText)", comment: "Amount of water used. The placeholder is a formated volume such as 300ml")
+                Text("Temperature: \(temperatureText)", comment: "Water temperature, The placeholder is a formatted temperature such as 96 °C")
+                Text("Time: \(timeText)",comment: "How long the brew took. The placeholder is a formatted duration such as 3 min, 30 seconds")
+                Text("Bag price: \(brew.bagPrice.formatted(.currency(code: "USD")))", comment: "Price paid for the bag of beans.  The placeholder is a formatted price")
+                Text("Brewed \(brew.brewedAt.formatted(date: .abbreviated, time: .shortened))", comment: "When the brew was made.  The placeholder is a formatted date and time")
 
                 HStack {
-                    Text("Grind")
-                    Text("Bloom")
-                    Text("Pour")
+                    Text("Grind", comment: "Brewing step 1: grind the coffee beans. A verb")
+                    Text("Bloom", comment: "Brewing step 2: wet the grounds with a little hot wter so they release gas. A coffee term not a flower")
+                    Text("Pour", comment: "Brewing step 3. pour the rest of the hot water over the grounds: A verb.")
                 }
                 .font(.caption)
                 .padding(.vertical, 6)
@@ -76,23 +73,31 @@ struct BrewDetailView: View {
                 .background(.thinMaterial, in: Capsule())
 
                 if isFavorite {
-                    Label("One of your favorites", systemImage: "star.fill")
-                        .foregroundStyle(.yellow)
+                    Label {
+                        Text("One of your favorites", comment: "Shown on a brew that the use has marked as a favorite")
+                    } icon: {
+                        Image(systemName: "star.fill")
+                    }
                 }
 
                 HStack {
                     ShareLink(item: shareMessage) {
-                        Label("Share", systemImage: "square.and.arrow.up")
+                        Label {
+                            Text("Share", comment: "Button that shares this view with other people. A verb")
+                                .minimumScaleFactor(0.75)
+                        } icon: {
+                            Image(systemName: "square.and.arrow.up")
+                        }
                     }
                     .buttonStyle(.borderedProminent)
 
                     Link(destination: URL(string: "https://example.com")!) {
                         HStack {
-                            Text("Visit Roaster")
+                            Text("Visit Roaster", comment: "Button that opens the roaster's website")
                                 .lineLimit(1)
-                            Image(systemName: "arrow.right")
+                                .minimumScaleFactor(0.75)
+                            Image(systemName: "arrow.forward")
                         }
-                        .frame(width: 130)
                     }
                     .buttonStyle(.bordered)
                 }

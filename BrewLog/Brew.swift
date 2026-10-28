@@ -17,20 +17,30 @@
 
 import Foundation
 
-enum BrewMethod: String, CaseIterable {
-    case pourOver = "Pour Over"
-    case frenchPress = "French Press"
-    case aeroPress = "AeroPress"
-    case espresso = "Espresso"
-    case coldBrew = "Cold Brew"
+enum BrewMethod: CaseIterable {
+    case pourOver
+    case frenchPress
+    case aeroPress
+    case espresso
+    case coldBrew
+    
+    var displayName: LocalizedStringResource {
+            switch self {
+            case .pourOver: LocalizedStringResource("Pour Over", comment: "Brew method: hot water poured slowly over coffee grounds in a filter")
+            case .frenchPress: LocalizedStringResource("French Press", comment: "Brew method: coffee steeped in a plunger pot, then pressed")
+            case .aeroPress: LocalizedStringResource("AeroPress", comment: "Brew method: brewed in an AeroPress. AeroPress is a brand name and may stay untranslated")
+            case .espresso: LocalizedStringResource("Espresso", comment: "Brew method: a short, intense shot of coffee made under pressure")
+            case .coldBrew: LocalizedStringResource("Cold Brew", comment: "Brew method: coffee steeped in cold water for many hours")
+            }
+    }
 
-    var blurb: String {
+    var blurb: LocalizedStringResource {
         switch self {
-        case .pourOver: "Clean and bright. Pour slowly in small circles."
-        case .frenchPress: "Full-bodied and rich. Steep, then press gently."
-        case .aeroPress: "Smooth and fast. Stir, then press steadily."
-        case .espresso: "Short and intense. Pull a shot under pressure."
-        case .coldBrew: "Mellow and sweet. Steep slowly in cold water."
+        case .pourOver: LocalizedStringResource("Clean and bright. Pour slowly in small circles.", comment: "Short description of the pour over method")
+        case .frenchPress: LocalizedStringResource("Full-bodied and rich. Steep, then press gently.", comment: "Short description of the French press method")
+        case .aeroPress: LocalizedStringResource("Smooth and fast. Stir, then press steadily.", comment: "Short description of the AeroPress method")
+        case .espresso: LocalizedStringResource("Short and intense. Pull a shot under pressure.", comment: "Short description of the espresso method. Pull a shot is barista slang for making espresso")
+        case .coldBrew: LocalizedStringResource("Mellow and sweet. Steep slowly in cold water.", comment: "Short description of the cold brew method")
         }
     }
 
@@ -47,6 +57,7 @@ enum BrewMethod: String, CaseIterable {
 
 struct Brew: Identifiable {
     let id = UUID()
+    // Bean and roaster names are proper names, so they stay plain strings and are never translated
     let beanName: String
     let roaster: String
     let method: BrewMethod
