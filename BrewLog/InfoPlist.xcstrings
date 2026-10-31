@@ -5,6 +5,18 @@
       "comment" : "Name of the app shown under its icon",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Brew Log"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Brew Log"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -17,6 +29,18 @@
       "comment" : "Short name for the app.  Do not translate.  It is the product name",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "BrewLog"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "BrewLog"
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",
@@ -29,6 +53,18 @@
       "comment" : "Explain why the app asks for camera access. It is used to scan a barcode on a bag of beans.",
       "extractionState" : "manual",
       "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "يمكنك مسح الباركود على كيس حبوب القهوة لإضافته إلى سجلك."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Scanne den Barcode auf einer Bohnentüte, um sie deinem Log hinzuzufügen."
+          }
+        },
         "en" : {
           "stringUnit" : {
             "state" : "new",

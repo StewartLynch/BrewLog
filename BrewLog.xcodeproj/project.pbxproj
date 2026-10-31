@@ -7,6 +7,8 @@
 	objects = {
 
 /* Begin PBXFileReference section */
+		BB420B19309547F400627BE5 /* AGENTS.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = AGENTS.md; sourceTree = "<group>"; };
+		BB420B1A309547F400627BE5 /* TRANSLATION.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = TRANSLATION.md; sourceTree = "<group>"; };
 		BBFEE9A1308ECAB80083EC52 /* BrewLog.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BrewLog.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -44,6 +46,8 @@
 			isa = PBXGroup;
 			children = (
 				BBFEE9A3308ECAB80083EC52 /* BrewLog */,
+				BB420B19309547F400627BE5 /* AGENTS.md */,
+				BB420B1A309547F400627BE5 /* TRANSLATION.md */,
 				BBFEE9A2308ECAB80083EC52 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -99,6 +103,7 @@
 				en,
 				Base,
 				de,
+				ar,
 			);
 			mainGroup = BBFEE998308ECAB80083EC52;
 			minimizedProjectReferenceProxies = 1;

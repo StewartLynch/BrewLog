@@ -2,112 +2,772 @@
   "sourceLanguage" : "en",
   "strings" : {
     "^[%lld cup](inflect: true)" : {
-      "comment" : "How many cups of coffee the brew makes. The number is the count of cups"
+      "comment" : "How many cups of coffee the brew makes. The number is the count of cups",
+      "localizations" : {
+        "ar" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld أكواب"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld كوبًا"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "كوب واحد"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld كوب"
+                }
+              },
+              "two" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "كوبان"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld كوب"
+                }
+              }
+            }
+          }
+        },
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld Tasse"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld Tassen"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld Tassen"
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld cup"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld cups"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld cups"
+                }
+              }
+            }
+          }
+        }
+      }
     },
     "^[%lld star](inflect: true)" : {
-      "comment" : "Star rating of a brew. The number is how many stars out of 5"
+      "comment" : "Star rating of a brew. The number is how many stars out of 5",
+      "localizations" : {
+        "ar" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld نجوم"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld نجمة"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "نجمة واحدة"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld نجمة"
+                }
+              },
+              "two" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "نجمتان"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld نجمة"
+                }
+              }
+            }
+          }
+        },
+        "de" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld Stern"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld Sterne"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld Sterne"
+                }
+              }
+            }
+          }
+        },
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld star"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld stars"
+                }
+              },
+              "zero" : {
+                "stringUnit" : {
+                  "state" : "machine_translated",
+                  "value" : "%lld stars"
+                }
+              }
+            }
+          }
+        }
+      }
     },
     "Add Favorite" : {
-      "comment" : "Swipe action that adds a brew to favorites"
+      "comment" : "Swipe action that adds a brew to favorites",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "إضافة إلى المفضلة"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Zu Favoriten"
+          }
+        }
+      }
     },
     "AeroPress" : {
-      "comment" : "Brew method: brewed in an AeroPress. AeroPress is a brand name and may stay untranslated"
+      "comment" : "Brew method: brewed in an AeroPress. AeroPress is a brand name and may stay untranslated",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "AeroPress"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "AeroPress"
+          }
+        }
+      }
     },
     "Bag price: %@" : {
-      "comment" : "Price paid for the bag of beans.  The placeholder is a formatted price"
+      "comment" : "Price paid for the bag of beans.  The placeholder is a formatted price",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "سعر الكيس: %@"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Preis der Tüte: %@"
+          }
+        }
+      }
     },
     "Bloom" : {
-      "comment" : "Brewing step 2: wet the grounds with a little hot wter so they release gas. A coffee term not a flower"
+      "comment" : "Brewing step 2: wet the grounds with a little hot wter so they release gas. A coffee term not a flower",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "الترطيب المسبق"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vorinfusion"
+          }
+        }
+      }
     },
     "Brewed %@" : {
-      "comment" : "When the brew was made.  The placeholder is a formatted date and time"
+      "comment" : "When the brew was made.  The placeholder is a formatted date and time",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "تاريخ التحضير: %@"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Zubereitet am %@"
+          }
+        }
+      }
     },
     "Brews" : {
-      "comment" : "Navigation title of the main list of brews"
+      "comment" : "Navigation title of the main list of brews",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "التحضيرات"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Brews"
+          }
+        }
+      }
     },
     "Choose a brew from the list to see its details." : {
-      "comment" : "Instructions to tap on a brew from the list"
+      "comment" : "Instructions to tap on a brew from the list",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "يرجى اختيار تحضير من القائمة لعرض تفاصيله."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Wähle einen Brew aus der Liste aus, um seine Details zu sehen."
+          }
+        }
+      }
     },
     "Clean and bright. Pour slowly in small circles." : {
-      "comment" : "Short description of the pour over method"
+      "comment" : "Short description of the pour over method",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "نكهة نقية ومشرقة. يرجى سكب الماء ببطء في دوائر صغيرة."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Klar und spritzig. Gieß langsam in kleinen Kreisen auf."
+          }
+        }
+      }
     },
     "Cold Brew" : {
-      "comment" : "Brew method: coffee steeped in cold water for many hours"
+      "comment" : "Brew method: coffee steeped in cold water for many hours",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "كولد برو"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Cold Brew"
+          }
+        }
+      }
     },
     "Dose: %@" : {
-      "comment" : "Weight of coffee used. The placeholder is a formatted weight such a 18 g"
+      "comment" : "Weight of coffee used. The placeholder is a formatted weight such a 18 g",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "كمية القهوة: %@"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Dosis: %@"
+          }
+        }
+      }
     },
     "Espresso" : {
-      "comment" : "Brew method: a short, intense shot of coffee made under pressure"
+      "comment" : "Brew method: a short, intense shot of coffee made under pressure",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "إسبريسو"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Espresso"
+          }
+        }
+      }
     },
     "Favorite" : {
-      "comment" : "VoiceOver label for the star shown next to a favorite brew"
+      "comment" : "VoiceOver label for the star shown next to a favorite brew",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "مفضلة"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Favorit"
+          }
+        }
+      }
     },
     "French Press" : {
-      "comment" : "Brew method: coffee steeped in a plunger pot, then pressed"
+      "comment" : "Brew method: coffee steeped in a plunger pot, then pressed",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "فرنش برس"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "French Press"
+          }
+        }
+      }
     },
     "Full-bodied and rich. Steep, then press gently." : {
-      "comment" : "Short description of the French press method"
+      "comment" : "Short description of the French press method",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "نكهة غنية وقوام كثيف. يرجى النقع ثم الضغط برفق."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Vollmundig und kräftig. Ziehen lassen, dann sanft herunterdrücken."
+          }
+        }
+      }
     },
     "Good morning, coffee lover!" : {
-      "comment" : "Greeting shown above the list of views"
+      "comment" : "Greeting shown above the list of views",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "صباح الخير يا محب القهوة!"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Guten Morgen, Kaffeeliebhaber!"
+          }
+        }
+      }
     },
     "Grind" : {
-      "comment" : "Brewing step 1: grind the coffee beans. A verb"
+      "comment" : "Brewing step 1: grind the coffee beans. A verb",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "الطحن"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mahlen"
+          }
+        }
+      }
     },
     "Just brewed %@!" : {
-      "comment" : "Text shared with friends. The placeholder is the name of a coffee bean."
+      "comment" : "Text shared with friends. The placeholder is the name of a coffee bean.",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "تم تحضير %@ للتو!"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Frisch gebrüht: %@!"
+          }
+        }
+      }
     },
     "Mellow and sweet. Steep slowly in cold water." : {
-      "comment" : "Short description of the cold brew method"
+      "comment" : "Short description of the cold brew method",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "نكهة ناعمة وحلوة. يرجى النقع ببطء في ماء بارد."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Mild und süß. Lass ihn langsam in kaltem Wasser ziehen."
+          }
+        }
+      }
     },
     "OK" : {
-      "comment" : "Button that dismisses the tip alert"
+      "comment" : "Button that dismisses the tip alert",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "حسنًا"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "OK"
+          }
+        }
+      }
     },
     "One of your favorites" : {
-      "comment" : "Shown on a brew that the use has marked as a favorite"
+      "comment" : "Shown on a brew that the use has marked as a favorite",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "من تحضيراتك المفضلة"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Einer deiner Favoriten"
+          }
+        }
+      }
     },
     "Pour" : {
-      "comment" : "Brewing step 3. pour the rest of the hot water over the grounds: A verb."
+      "comment" : "Brewing step 3. pour the rest of the hot water over the grounds: A verb.",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "السكب"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Aufguss"
+          }
+        }
+      }
     },
     "Pour Over" : {
-      "comment" : "Brew method: hot water poured slowly over coffee grounds in a filter"
+      "comment" : "Brew method: hot water poured slowly over coffee grounds in a filter",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "بور أوفر"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Handfilter"
+          }
+        }
+      }
     },
     "Remove Favorite" : {
-      "comment" : "Swipe action that removes a brew from favorites"
+      "comment" : "Swipe action that removes a brew from favorites",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "إزالة من المفضلة"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Aus Favoriten"
+          }
+        }
+      }
     },
     "Select a brew" : {
-      "comment" : "Title of the ContentUnavailable View if no brew is selected"
+      "comment" : "Title of the ContentUnavailable View if no brew is selected",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "يرجى اختيار تحضير"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Brew auswählen"
+          }
+        }
+      }
     },
     "Share" : {
-      "comment" : "Button that shares this view with other people. A verb"
+      "comment" : "Button that shares this view with other people. A verb",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "مشاركة"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Teilen"
+          }
+        }
+      }
     },
     "Short and intense. Pull a shot under pressure." : {
-      "comment" : "Short description of the espresso method. Pull a shot is barista slang for making espresso"
+      "comment" : "Short description of the espresso method. Pull a shot is barista slang for making espresso",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "قصير ومركّز. يُستخلص شوت الإسبريسو تحت الضغط."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Kurz und intensiv. Zieh einen Shot unter Druck."
+          }
+        }
+      }
     },
     "Smooth and fast. Stir, then press steadily." : {
-      "comment" : "Short description of the AeroPress method"
+      "comment" : "Short description of the AeroPress method",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "ناعم وسريع. يرجى التحريك ثم الضغط بثبات."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Samtig und schnell. Rühre um und drücke dann gleichmäßig."
+          }
+        }
+      }
     },
     "Swipe a brew to mark it as a favorite." : {
-      "comment" : "Body of the usage tip alert"
+      "comment" : "Body of the usage tip alert",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "يرجى تمرير التحضير جانبًا لإضافته إلى المفضلة."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Wische einen Brew zur Seite, um ihn als Favorit zu markieren."
+          }
+        }
+      }
     },
     "Temperature: %@" : {
-      "comment" : "Water temperature, The placeholder is a formatted temperature such as 96 °C"
+      "comment" : "Water temperature, The placeholder is a formatted temperature such as 96 °C",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "درجة الحرارة: %@"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Temperatur: %@"
+          }
+        }
+      }
     },
     "Time: %@" : {
-      "comment" : "How long the brew took. The placeholder is a formatted duration such as 3 min, 30 seconds"
+      "comment" : "How long the brew took. The placeholder is a formatted duration such as 3 min, 30 seconds",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "المدة: %@"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Zeit: %@"
+          }
+        }
+      }
     },
     "Tip" : {
-      "comment" : "Title of the alert that shows a usage tip"
+      "comment" : "Title of the alert that shows a usage tip",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "نصيحة"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tipp"
+          }
+        }
+      }
     },
     "Tips" : {
-      "comment" : "Toolbar button that shows a usage tip"
+      "comment" : "Toolbar button that shows a usage tip",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "نصائح"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Tipps"
+          }
+        }
+      }
     },
     "Visit Roaster" : {
-      "comment" : "Button that opens the roaster's website"
+      "comment" : "Button that opens the roaster's website",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "زيارة المحمصة"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Zur Rösterei"
+          }
+        }
+      }
     },
     "Water: %@" : {
-      "comment" : "Amount of water used. The placeholder is a formated volume such as 300ml"
+      "comment" : "Amount of water used. The placeholder is a formated volume such as 300ml",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "الماء: %@"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "machine_translated",
+            "value" : "Wasser: %@"
+          }
+        }
+      }
     }
   },
   "version" : "1.3"
