@@ -22,7 +22,7 @@ Warm and friendly, like a good barista. Use the informal "you" where the languag
 | Dose | The weight of ground coffee used |
 | Pull a shot | Barista slang for making espresso |
 | Favorite | A brew the user has starred |
-## Languate notes
+## Language notes
 - German (de): informal "du". German words run long, so keep button labels short.
 - Arabic (ar): Modern Standard Arabic. Let the system format numbers. Do not type digits into the translation unless they are part of the placeholder.
 ## Technical rules
