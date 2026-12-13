@@ -1,6 +1,10 @@
 # BrewLog
 
-![AppIcon128](Images/AppIcon128.png) This is the **completed source code for part 1** for the video on **translating your app using Agents **
+![AppIcon128](Images/AppIcon128.png) This is the **completed source code for part 1** for the video on **translating your app using Agents**
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=Zs2PSjCk4hY
+" target="_blank"><img src="http://img.youtube.com/vi/Zs2PSjCk4hY/0.jpg" 
+alt="Part 1" width="480" height="360" border="1" /></a>
 
 If you want to support my work, you can - </br>
 
